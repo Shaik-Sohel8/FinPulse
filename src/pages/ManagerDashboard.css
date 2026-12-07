@@ -205,7 +205,7 @@
 .mgr-usage-section:hover{
   border-color: #38bdf8;
   box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
-  transform: scale(1.03);
+  transform: scale(1.0);
   transition: ease-in-out 0.2s;
 }
 
@@ -214,6 +214,13 @@
   grid-template-columns: repeat(2, 1fr);
   gap: 16px;
   margin-top: 16px;
+}
+
+.mgr-usage-card:hover{
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
+  transform: scale(1.03);
+  transition: ease-in-out 0.2s;
 }
 
 .mgr-usage-card {
